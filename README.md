@@ -4,6 +4,16 @@
 
 [Land60 · Iris 5 预发行版](https://github.com/ruokongx/Skyreach-Archipelago/releases/tag/land60) · [Land51 · Iris 4 稳定版](https://github.com/ruokongx/Skyreach-Archipelago/releases/tag/land51) · [Iris 生成器仓库](https://github.com/VolmitSoftware/Iris) · [配包源码](config/irisworldgen/packs)
 
+## 群岛实景
+
+| 云海上的群岛 | 草原上的村庄 |
+|:---:|:---:|
+| [![云层之间的森林、雪峰与樱花林](previews/land60/clouds.png)](previews/land60/clouds.png) | [![竹林和群岛环绕的草原村庄](previews/land60/village.png)](previews/land60/village.png) |
+| **错落的山林** | **从虚空仰望** |
+| [![不同高度的针叶林、草坡与樱花林](previews/land60/islands.png)](previews/land60/islands.png) | [![阳光穿过浮岛之间的空隙，照亮收拢的岛底与瀑布](previews/land60/sunlight.png)](previews/land60/sunlight.png) |
+
+*Land60 游戏实拍，点击图片查看原图。光影效果取决于客户端设置。*
+
 ## 基岩消失之后
 
 没人记得基岩是什么时候消失的。
