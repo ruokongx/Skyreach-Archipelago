@@ -1,0 +1,876 @@
+{
+  "name": "trial_chambers",
+  "derivative": "minecraft:dripstone_caves",
+  "vanillaDerivative": "minecraft:dripstone_caves",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ],
+  "mergeFloatingChildBiomes": true,
+  "color": "#7FC08A",
+  "biomeSkyScatter": [
+    "minecraft:dripstone_caves"
+  ],
+  "biomeScatter": [
+    "minecraft:dripstone_caves"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 4
+  },
+  "structures": [
+    {
+      "placementId": "land26-trial_chambers",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:trial_chambers"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 13,
+      "separation": 6,
+      "salt": 220044,
+      "underground": true,
+      "minHeight": 8,
+      "maxHeight": 212,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      }
+    }
+  ],
+  "floatingChildBiomes": [
+    {
+      "biome": "isles/desert",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "PERLIN",
+        "zoom": 1.4117
+      },
+      "footprintThreshold": 0.547,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 6.6
+      },
+      "minHeightAboveSurface": 84,
+      "maxHeightAboveSurface": 180,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 1.15
+      },
+      "topShapeAmp": 1,
+      "maxTopHeight": 16,
+      "maxThickness": 63,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 4,
+      "bottomDepthMax": 34,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 10,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 1,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 8
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 7
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 12
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#557D62",
+      "carveStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.52
+      },
+      "carveThreshold": 0.745
+    },
+    {
+      "biome": "isles/desert",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.8576
+      },
+      "footprintThreshold": 0.66,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 6.1
+      },
+      "minHeightAboveSurface": 28,
+      "maxHeightAboveSurface": 148,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "topShapeAmp": 1,
+      "maxTopHeight": 11,
+      "maxThickness": 40,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.61
+      },
+      "bottomDepthMin": 3,
+      "bottomDepthMax": 18,
+      "bottomExponent": 1.05,
+      "edgeTaperWidth": 8,
+      "edgeTaperExponent": 1.05,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 0.8,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 8
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 7
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 12
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 0.85,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#557D62"
+    },
+    {
+      "biome": "isles/desert",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "FRACTAL_FBM_SIMPLEX",
+        "zoom": 1.4883
+      },
+      "footprintThreshold": 0.362,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 7.4
+      },
+      "minHeightAboveSurface": 184,
+      "maxHeightAboveSurface": 184,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 1.25
+      },
+      "topShapeAmp": 0.5,
+      "maxTopHeight": 8,
+      "maxThickness": 73,
+      "bottomStyle": {
+        "style": "FRACTAL_RM_SIMPLEX",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 13,
+      "bottomDepthMax": 42,
+      "bottomExponent": 1.2,
+      "edgeTaperWidth": 9,
+      "edgeTaperExponent": 1.15,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 1.2,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 8
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 7
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 12
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": false,
+      "color": "#E4EDF2",
+      "carveStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.52
+      },
+      "carveThreshold": 0.85
+    },
+    {
+      "biome": "isles/desert",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "SIMPLEX",
+        "zoom": 1.1251
+      },
+      "footprintThreshold": 0.74,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 4.8
+      },
+      "minHeightAboveSurface": 110,
+      "maxHeightAboveSurface": 210,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.86
+      },
+      "topShapeAmp": 1,
+      "maxTopHeight": 14,
+      "maxThickness": 52,
+      "bottomStyle": {
+        "style": "FRACTAL_RM_SIMPLEX",
+        "zoom": 0.66
+      },
+      "bottomDepthMin": 4,
+      "bottomDepthMax": 24,
+      "bottomExponent": 1.15,
+      "edgeTaperWidth": 8,
+      "edgeTaperExponent": 1.1,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 1.55,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 8
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 7
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 12
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 0.72,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#E4EDF2"
+    },
+    {
+      "biome": "caves/sulfur_caves",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "PERLIN",
+        "zoom": 1.7893
+      },
+      "footprintThreshold": 0.626,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 11
+      },
+      "minHeightAboveSurface": 8,
+      "maxHeightAboveSurface": 36,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 1.6
+      },
+      "topShapeAmp": 1,
+      "maxTopHeight": 4,
+      "maxThickness": 65,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 16,
+      "bottomDepthMax": 42,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 10,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 0.55,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 4,
+          "maxHeight": 6,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 5
+            },
+            {
+              "block": "minecraft:sulfur",
+              "weight": 3
+            }
+          ],
+          "style": {
+            "style": "SIMPLEX",
+            "zoom": 0.17
+          }
+        },
+        {
+          "minHeight": 70,
+          "maxHeight": 80,
+          "palette": [
+            {
+              "block": "minecraft:sulfur",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:cinnabar",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 3
+            }
+          ],
+          "style": {
+            "style": "SIMPLEX",
+            "zoom": 0.17
+          }
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#557D62",
+      "carveStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "carveThreshold": 0.59,
+      "localFluidHeight": 7,
+      "carving": "caves/sulfur_caves"
+    },
+    {
+      "biome": "isles/desert",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "FRACTAL_FBM_SIMPLEX",
+        "zoom": 2.5787
+      },
+      "footprintThreshold": 0.649,
+      "altitudeStyle": {
+        "style": "PERLIN",
+        "zoom": 18
+      },
+      "minHeightAboveSurface": 66,
+      "maxHeightAboveSurface": 222,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 1.6
+      },
+      "topShapeAmp": 1,
+      "maxTopHeight": 6,
+      "maxThickness": 63,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 4,
+      "bottomDepthMax": 29,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 11,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 0.55,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 8
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 7
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 12
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#557D62"
+    },
+    {
+      "biome": "isles/desert",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "SIMPLEX",
+        "zoom": 2.0935
+      },
+      "footprintThreshold": 0.712,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 11
+      },
+      "minHeightAboveSurface": 233,
+      "maxHeightAboveSurface": 298,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 1.6
+      },
+      "topShapeAmp": 1,
+      "maxTopHeight": 6,
+      "maxThickness": 63,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 4,
+      "bottomDepthMax": 29,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 11,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 0.55,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 8
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 7
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 12
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#557D62"
+    }
+  ]
+}

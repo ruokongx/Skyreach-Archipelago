@@ -1,0 +1,552 @@
+{
+  "name": "mineshaft_mesa",
+  "derivative": "minecraft:badlands",
+  "vanillaDerivative": "minecraft:badlands",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 87,
+      "max": 87
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ],
+  "mergeFloatingChildBiomes": true,
+  "floatingChildBiomes": [
+    {
+      "biome": "isles/upland_badlands",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "PERLIN",
+        "zoom": 1.3639
+      },
+      "footprintThreshold": 0.547,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 8.01
+      },
+      "minHeightAboveSurface": 130,
+      "maxHeightAboveSurface": 254,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 0.908
+      },
+      "topShapeAmp": 1,
+      "maxTopHeight": 27,
+      "maxThickness": 68,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 4,
+      "bottomDepthMax": 34,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 10,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 1,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:terracotta",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:orange_terracotta",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:terracotta",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#557D62",
+      "carveStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.52
+      },
+      "carveThreshold": 0.745
+    },
+    {
+      "biome": "isles/upland_badlands",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.9896
+      },
+      "footprintThreshold": 0.74,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 8.24
+      },
+      "minHeightAboveSurface": 46,
+      "maxHeightAboveSurface": 226,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.679
+      },
+      "topShapeAmp": 1,
+      "maxTopHeight": 24,
+      "maxThickness": 57,
+      "bottomStyle": {
+        "style": "FRACTAL_RM_SIMPLEX",
+        "zoom": 0.66
+      },
+      "bottomDepthMin": 4,
+      "bottomDepthMax": 24,
+      "bottomExponent": 1.15,
+      "edgeTaperWidth": 8,
+      "edgeTaperExponent": 1.1,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 1.55,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:terracotta",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:orange_terracotta",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:terracotta",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 0.72,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#E4EDF2"
+    },
+    {
+      "biome": "caves/sulfur_caves",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "PERLIN",
+        "zoom": 1.761
+      },
+      "footprintThreshold": 0.626,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 11
+      },
+      "minHeightAboveSurface": 2,
+      "maxHeightAboveSurface": 30,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 1.6
+      },
+      "topShapeAmp": 1,
+      "maxTopHeight": 4,
+      "maxThickness": 65,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 16,
+      "bottomDepthMax": 42,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 10,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 0.55,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 4,
+          "maxHeight": 6,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 5
+            },
+            {
+              "block": "minecraft:sulfur",
+              "weight": 3
+            }
+          ],
+          "style": {
+            "style": "SIMPLEX",
+            "zoom": 0.17
+          }
+        },
+        {
+          "minHeight": 70,
+          "maxHeight": 80,
+          "palette": [
+            {
+              "block": "minecraft:sulfur",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:cinnabar",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 3
+            }
+          ],
+          "style": {
+            "style": "SIMPLEX",
+            "zoom": 0.17
+          }
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#557D62",
+      "carveStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "carveThreshold": 0.59,
+      "localFluidHeight": 7,
+      "carving": "caves/sulfur_caves"
+    },
+    {
+      "biome": "isles/upland_badlands",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "FRACTAL_FBM_SIMPLEX",
+        "zoom": 2.2907
+      },
+      "footprintThreshold": 0.649,
+      "altitudeStyle": {
+        "style": "PERLIN",
+        "zoom": 7.22
+      },
+      "minHeightAboveSurface": 13,
+      "maxHeightAboveSurface": 264,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 1.264
+      },
+      "topShapeAmp": 1,
+      "maxTopHeight": 10,
+      "maxThickness": 68,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 4,
+      "bottomDepthMax": 29,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 11,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 0.55,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:terracotta",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:orange_terracotta",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:terracotta",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#557D62"
+    },
+    {
+      "biome": "isles/upland_badlands",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "SIMPLEX",
+        "zoom": 1.9367
+      },
+      "footprintThreshold": 0.712,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 8.11
+      },
+      "minHeightAboveSurface": 201,
+      "maxHeightAboveSurface": 279,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 1.264
+      },
+      "topShapeAmp": 1,
+      "maxTopHeight": 10,
+      "maxThickness": 68,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 4,
+      "bottomDepthMax": 29,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 11,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 0.55,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:terracotta",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:orange_terracotta",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:terracotta",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#557D62"
+    }
+  ],
+  "color": "#D8B36C",
+  "biomeSkyScatter": [
+    "minecraft:badlands",
+    "minecraft:eroded_badlands"
+  ],
+  "biomeScatter": [
+    "minecraft:badlands",
+    "minecraft:eroded_badlands"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 4
+  },
+  "structures": [
+    {
+      "placementId": "land47-mineshaft_mesa",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:mineshaft_mesa"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 11,
+      "separation": 5,
+      "salt": 47321,
+      "underground": true,
+      "minHeight": -27,
+      "maxHeight": 9,
+      "allowWater": true,
+      "terrain": {
+        "mode": "ENCASE",
+        "shape": "ERODED",
+        "erosionStrength": 1,
+        "erosionFrequency": 0.05,
+        "horizontalPadding": 1,
+        "ceilingPadding": 1,
+        "floorPadding": 2,
+        "encasePalette": {
+          "palette": [
+            {
+              "block": "minecraft:terracotta"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

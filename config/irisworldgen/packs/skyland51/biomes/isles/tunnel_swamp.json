@@ -1,0 +1,303 @@
+{
+  "name": "swamp",
+  "derivative": "minecraft:swamp",
+  "vanillaDerivative": "minecraft:swamp",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:gravel",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope0",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope1",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope2",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope3",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope4",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope5",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope6",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope7",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope8",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope9",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope10",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope11",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 107,
+      "maxHeight": 117,
+      "palette": [
+        {
+          "block": "minecraft:deepslate",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.08360000000000001,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.36
+      },
+      "palette": [
+        {
+          "block": "minecraft:blue_orchid",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:short_grass",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:brown_mushroom",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "waters/fen0",
+        "waters/fen1",
+        "waters/fen2",
+        "waters/fen3",
+        "waters/fen4",
+        "waters/fen5",
+        "waters/fen6",
+        "waters/fen7",
+        "waters/fen8",
+        "waters/fen9",
+        "waters/fen10",
+        "waters/fen11"
+      ],
+      "chance": 0.74,
+      "density": 1
+    },
+    {
+      "place": [
+        "trees/oak_1",
+        "trees/oak_2"
+      ],
+      "chance": 0.32,
+      "density": 2
+    }
+  ]
+}

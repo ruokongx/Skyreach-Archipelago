@@ -1,0 +1,15 @@
+{
+  "interpolator": {
+    "function": "STARCAST_12",
+    "horizontalScale": 10
+  },
+  "seed": 4411,
+  "composite": [
+    {
+      "seed": 4411,
+      "style": {
+        "style": "FLAT"
+      }
+    }
+  ]
+}

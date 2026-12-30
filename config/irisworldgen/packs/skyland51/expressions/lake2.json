@@ -1,0 +1,10 @@
+{
+  "expression": "(floor((1/(1+((x-128*floor((x+64)/128)-9*(1-((1-(floor((x+64)/128)-2*floor(floor((x+64)/128)/2)))*(1-(floor((z+64)/128)-2*floor(floor((z+64)/128)/2)))))*sin(0.018*z+0.01*x))*(x-128*floor((x+64)/128)-9*(1-((1-(floor((x+64)/128)-2*floor(floor((x+64)/128)/2)))*(1-(floor((z+64)/128)-2*floor(floor((z+64)/128)/2)))))*sin(0.018*z+0.01*x))+(z-128*floor((z+64)/128)-9*(1-((1-(floor((x+64)/128)-2*floor(floor((x+64)/128)/2)))*(1-(floor((z+64)/128)-2*floor(floor((z+64)/128)/2)))))*sin(0.018*x+0.01*z))*(z-128*floor((z+64)/128)-9*(1-((1-(floor((x+64)/128)-2*floor(floor((x+64)/128)/2)))*(1-(floor((z+64)/128)-2*floor(floor((z+64)/128)/2)))))*sin(0.018*x+0.01*z)))/((38+19*((1-(floor((x+64)/128)-2*floor(floor((x+64)/128)/2)))*(1-(floor((z+64)/128)-2*floor(floor((z+64)/128)/2))))+2.4*sin(0.077*x+0.014*z)+1.7*sin(0.081*z-0.04*x))*(38+19*((1-(floor((x+64)/128)-2*floor(floor((x+64)/128)/2)))*(1-(floor((z+64)/128)-2*floor(floor((z+64)/128)/2))))+2.4*sin(0.077*x+0.014*z)+1.7*sin(0.081*z-0.04*x)))))+0.3630))*floor(1.0002/(1+0.0002*(abs(levelAt(x+13,z)-levelAt(x,z))+abs(levelAt(x-13,z)-levelAt(x,z))+abs(levelAt(x,z+13)-levelAt(x,z))+abs(levelAt(x,z-13)-levelAt(x,z))+abs(levelAt(x+9,z+9)-levelAt(x,z))+abs(levelAt(x-9,z+9)-levelAt(x,z))+abs(levelAt(x+9,z-9)-levelAt(x,z))+abs(levelAt(x-9,z-9)-levelAt(x,z))+abs(levelAt(x+4,z)-levelAt(x,z))+abs(levelAt(x-4,z)-levelAt(x,z))+abs(levelAt(x,z+4)-levelAt(x,z))+abs(levelAt(x,z-4)-levelAt(x,z)))))",
+  "functions": [
+    {
+      "name": "levelAt",
+      "engineStreamValue": "NATURAL_HEIGHT",
+      "args": 2
+    }
+  ]
+}

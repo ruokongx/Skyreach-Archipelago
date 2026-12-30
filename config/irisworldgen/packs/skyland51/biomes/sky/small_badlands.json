@@ -1,0 +1,200 @@
+{
+  "name": "Small Badlands",
+  "derivative": "minecraft:badlands",
+  "vanillaDerivative": "minecraft:badlands",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 59,
+      "max": 59
+    },
+    {
+      "generator": "village_margin",
+      "min": 6,
+      "max": 6
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ],
+  "mergeFloatingChildBiomes": true,
+  "floatingChildBiomes": [
+    {
+      "biome": "isles/badlands",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "PERLIN",
+        "zoom": 1.3639
+      },
+      "footprintThreshold": 0.32,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 6.6
+      },
+      "minHeightAboveSurface": 116,
+      "maxHeightAboveSurface": 119,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 1.45
+      },
+      "topShapeAmp": 0.82,
+      "maxTopHeight": 10,
+      "maxThickness": 63,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 8,
+      "bottomDepthMax": 30,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 8,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 1,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 8
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 7
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 12
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#557D62",
+      "carveStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.52
+      },
+      "carveThreshold": 0.91
+    }
+  ],
+  "color": "#D8B36C",
+  "biomeSkyScatter": [
+    "minecraft:badlands",
+    "minecraft:eroded_badlands"
+  ],
+  "biomeScatter": [
+    "minecraft:badlands",
+    "minecraft:eroded_badlands"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 4
+  },
+  "structures": [
+    {
+      "placementId": "land23-small_badlands-ruined_portal_mountain",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:ruined_portal_mountain"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 10,
+      "salt": 227717,
+      "underground": false,
+      "minHeight": 121,
+      "maxHeight": 123,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      },
+      "stilt": {
+        "maxDepth": 7,
+        "spacing": 1,
+        "palette": {
+          "palette": [
+            {
+              "block": "minecraft:netherrack"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

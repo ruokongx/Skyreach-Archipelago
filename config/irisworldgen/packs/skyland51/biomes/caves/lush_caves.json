@@ -1,0 +1,249 @@
+{
+  "name": "lush_caves",
+  "derivative": "minecraft:lush_caves",
+  "vanillaDerivative": "minecraft:lush_caves",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:gravel",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 2,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:moss_block",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:rooted_dirt",
+          "weight": 2
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.17
+      }
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:clay",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:moss_block",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:rooted_dirt",
+          "weight": 2
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.17
+      }
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "pass",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "vault",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "pass",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:clay",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:moss_block",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:rooted_dirt",
+          "weight": 2
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.17
+      }
+    },
+    {
+      "minHeight": 70,
+      "maxHeight": 80,
+      "palette": [
+        {
+          "block": "minecraft:moss_block",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 6
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.17
+      }
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.127,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.24
+      },
+      "palette": [
+        {
+          "block": "minecraft:azalea",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:short_grass",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:flowering_azalea",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.047,
+      "stackMin": 1,
+      "stackMax": 4,
+      "palette": [
+        {
+          "block": "minecraft:cave_vines_plant[berries=false]"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:cave_vines[berries=true]"
+        },
+        {
+          "block": "minecraft:cave_vines[berries=false]"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "waters/lush0",
+        "waters/lush1",
+        "waters/lush2",
+        "waters/lush3",
+        "waters/lush4",
+        "waters/lush5",
+        "waters/lush6",
+        "waters/lush7"
+      ],
+      "density": 1,
+      "chance": 0.59
+    }
+  ],
+  "entitySpawners": [
+    "axolotl",
+    "glow_squid"
+  ],
+  "caveProfile": {
+    "enabled": true,
+    "baseDensityStyle": {
+      "style": "SIMPLEX",
+      "zoom": 0.38
+    },
+    "detailDensityStyle": {
+      "style": "PERLIN",
+      "zoom": 0.19
+    },
+    "baseWeight": 0.83,
+    "detailWeight": 0.17,
+    "thresholdBias": 0.08,
+    "densityThreshold": {
+      "min": -0.12,
+      "max": 0.02,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.56
+      }
+    }
+  }
+}

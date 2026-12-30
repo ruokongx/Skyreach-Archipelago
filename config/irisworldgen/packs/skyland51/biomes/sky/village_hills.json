@@ -1,0 +1,257 @@
+{
+  "name": "Village hills",
+  "derivative": "minecraft:plains",
+  "vanillaDerivative": "minecraft:plains",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 61,
+      "max": 61
+    },
+    {
+      "generator": "village_margin",
+      "min": 6,
+      "max": 6
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ],
+  "mergeFloatingChildBiomes": true,
+  "floatingChildBiomes": [
+    {
+      "biome": "isles/plains",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "PERLIN",
+        "zoom": 1.5967
+      },
+      "footprintThreshold": 0.035,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 6.6
+      },
+      "minHeightAboveSurface": 117,
+      "maxHeightAboveSurface": 120,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 1.85
+      },
+      "topShapeAmp": 0.8,
+      "maxTopHeight": 9,
+      "maxThickness": 63,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 13,
+      "bottomDepthMax": 42,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 9,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 1,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 8
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 7
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 12
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": false,
+      "color": "#557D62",
+      "carveStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.52
+      },
+      "carveThreshold": 0.85,
+      "extraObjects": [
+        {
+          "place": [
+            "waters/fen0",
+            "waters/fen1",
+            "waters/fen2",
+            "waters/fen3",
+            "waters/fen4",
+            "waters/fen5",
+            "waters/fen6",
+            "waters/fen7"
+          ],
+          "chance": 0.13,
+          "density": 1
+        },
+        {
+          "place": [
+            "trees/oak_1",
+            "trees/oak_2",
+            "trees/birch_1"
+          ],
+          "chance": 0.44,
+          "density": 3
+        }
+      ]
+    }
+  ],
+  "color": "#C4D1DD",
+  "biomeSkyScatter": [
+    "minecraft:plains"
+  ],
+  "biomeScatter": [
+    "minecraft:plains"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 4
+  },
+  "structures": [
+    {
+      "placementId": "village-hills",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:village_plains",
+          "jigsaw": {
+            "maxDistanceVertical": 18,
+            "maxDistanceHorizontal": 52
+          }
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 8,
+      "separation": 6,
+      "salt": 667788,
+      "underground": false,
+      "minHeight": 122,
+      "maxHeight": 124,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      },
+      "stilt": {
+        "maxDepth": 32,
+        "spacing": 1,
+        "palette": {
+          "palette": [
+            {
+              "block": "minecraft:stone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "placementId": "land23-village_hills-ruined_portal",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:ruined_portal"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 36,
+      "separation": 18,
+      "salt": 227717,
+      "underground": true,
+      "minHeight": 119,
+      "maxHeight": 121,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      },
+      "stilt": {
+        "maxDepth": 7,
+        "spacing": 1,
+        "palette": {
+          "palette": [
+            {
+              "block": "minecraft:netherrack"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

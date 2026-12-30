@@ -1,0 +1,12 @@
+{
+  "group": "NORMAL",
+  "spawns": [
+    {
+      "entity": "pufferfish",
+      "minSpawns": 1,
+      "maxSpawns": 1,
+      "rarity": 4
+    }
+  ],
+  "maxEntitiesPerChunk": 2
+}

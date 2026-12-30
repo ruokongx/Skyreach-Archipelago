@@ -1,0 +1,266 @@
+{
+  "name": "Village desert",
+  "derivative": "minecraft:desert",
+  "vanillaDerivative": "minecraft:desert",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 94,
+      "max": 94
+    },
+    {
+      "generator": "village_margin",
+      "min": 6,
+      "max": 6
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ],
+  "mergeFloatingChildBiomes": true,
+  "floatingChildBiomes": [
+    {
+      "biome": "isles/desert",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "PERLIN",
+        "zoom": 1.5967
+      },
+      "footprintThreshold": 0.035,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 6.6
+      },
+      "minHeightAboveSurface": 151,
+      "maxHeightAboveSurface": 154,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 2.25
+      },
+      "topShapeAmp": 0.62,
+      "maxTopHeight": 8,
+      "maxThickness": 63,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 13,
+      "bottomDepthMax": 42,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 9,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 1,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:sandstone",
+              "weight": 5
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 7
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 12
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": false,
+      "color": "#557D62",
+      "carveStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.52
+      },
+      "carveThreshold": 0.85
+    }
+  ],
+  "color": "#D8B36C",
+  "biomeSkyScatter": [
+    "minecraft:desert"
+  ],
+  "biomeScatter": [
+    "minecraft:desert"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 4
+  },
+  "structures": [
+    {
+      "placementId": "village-desert",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:village_desert",
+          "jigsaw": {
+            "maxDistanceVertical": 18,
+            "maxDistanceHorizontal": 52
+          }
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 8,
+      "separation": 6,
+      "salt": 667788,
+      "underground": false,
+      "minHeight": 155,
+      "maxHeight": 157,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      },
+      "stilt": {
+        "maxDepth": 32,
+        "spacing": 1,
+        "palette": {
+          "palette": [
+            {
+              "block": "minecraft:sandstone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "placementId": "land23-village_desert-desert_pyramid",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:desert_pyramid"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 10,
+      "salt": 227712,
+      "underground": false,
+      "minHeight": 155,
+      "maxHeight": 157,
+      "allowWater": true,
+      "terrain": {
+        "mode": "ENCASE",
+        "shape": "BOX",
+        "horizontalPadding": 0,
+        "ceilingPadding": 0,
+        "floorPadding": 23,
+        "encasePalette": {
+          "style": {
+            "expression": "pyramid-village-desert",
+            "zoom": 1
+          },
+          "zoom": 1,
+          "palette": [
+            {
+              "block": "minecraft:sandstone"
+            },
+            {
+              "block": "minecraft:air"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "placementId": "land23-village_desert-ruined_portal_desert",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:ruined_portal_desert"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 36,
+      "separation": 18,
+      "salt": 227717,
+      "underground": false,
+      "minHeight": 155,
+      "maxHeight": 157,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      },
+      "stilt": {
+        "maxDepth": 7,
+        "spacing": 1,
+        "palette": {
+          "palette": [
+            {
+              "block": "minecraft:netherrack"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

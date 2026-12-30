@@ -1,0 +1,152 @@
+{
+  "name": "Riverside snowy_taiga isles",
+  "derivative": "minecraft:snowy_taiga",
+  "vanillaDerivative": "minecraft:snowy_taiga",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:gravel",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:snow_block",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:dirt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:dirt",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 6,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 12
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 110,
+      "maxHeight": 120,
+      "palette": [
+        {
+          "block": "minecraft:deepslate",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "decorators": [],
+  "objects": [
+    {
+      "place": [
+        "trees/spruce_1",
+        "trees/spruce_2"
+      ],
+      "chance": 0.52,
+      "density": 1
+    },
+    {
+      "place": [
+        "waters/floe0",
+        "waters/floe1",
+        "waters/floe2",
+        "waters/floe3",
+        "waters/floe4",
+        "waters/floe5",
+        "waters/floe6",
+        "waters/floe7",
+        "waters/floe8",
+        "waters/floe9",
+        "waters/floe10",
+        "waters/floe11",
+        "waters/floe12",
+        "waters/floe13"
+      ],
+      "chance": 0.78,
+      "density": 1
+    }
+  ],
+  "entitySpawners": [
+    "salmon"
+  ],
+  "biomeScatter": [
+    "minecraft:snowy_taiga",
+    "minecraft:frozen_river",
+    "minecraft:snowy_taiga"
+  ],
+  "biomeSkyScatter": [
+    "minecraft:snowy_taiga",
+    "minecraft:frozen_river",
+    "minecraft:snowy_taiga"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 0.42
+  }
+}

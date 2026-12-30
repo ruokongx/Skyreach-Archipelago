@@ -1,0 +1,354 @@
+{
+  "name": "flower_forest",
+  "derivative": "minecraft:flower_forest",
+  "vanillaDerivative": "minecraft:flower_forest",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:gravel",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope0",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope1",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope2",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope3",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope4",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope5",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope6",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope7",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope8",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope9",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope10",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "slope11",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 110,
+      "maxHeight": 120,
+      "palette": [
+        {
+          "block": "minecraft:deepslate",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.011,
+      "stackMin": 2,
+      "stackMax": 2,
+      "palette": [
+        {
+          "block": "minecraft:rose_bush[half=lower]"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:rose_bush[half=upper]"
+        }
+      ]
+    },
+    {
+      "chance": 0.011,
+      "stackMin": 2,
+      "stackMax": 2,
+      "palette": [
+        {
+          "block": "minecraft:peony[half=lower]"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:peony[half=upper]"
+        }
+      ]
+    },
+    {
+      "chance": 0.011,
+      "stackMin": 2,
+      "stackMax": 2,
+      "palette": [
+        {
+          "block": "minecraft:lilac[half=lower]"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:lilac[half=upper]"
+        }
+      ]
+    },
+    {
+      "chance": 0.41,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.21
+      },
+      "palette": [
+        {
+          "block": "minecraft:dandelion"
+        },
+        {
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:red_tulip"
+        },
+        {
+          "block": "minecraft:orange_tulip"
+        },
+        {
+          "block": "minecraft:white_tulip"
+        },
+        {
+          "block": "minecraft:pink_tulip"
+        },
+        {
+          "block": "minecraft:oxeye_daisy"
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley"
+        },
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "trees/oak_1",
+        "trees/oak_2"
+      ],
+      "chance": 0.52,
+      "density": 2
+    }
+  ]
+}

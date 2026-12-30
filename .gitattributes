@@ -1,0 +1,7 @@
+config/** -text whitespace=cr-at-eol
+*.iob binary
+*.png binary
+*.md text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+LICENSE text eol=lf

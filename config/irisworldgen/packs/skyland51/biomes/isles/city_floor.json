@@ -1,0 +1,42 @@
+{
+  "name": "city_floor",
+  "derivative": "minecraft:deep_dark",
+  "vanillaDerivative": "minecraft:deep_dark",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:deepslate",
+        "weight": 8
+      },
+      {
+        "block": "minecraft:sculk",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:deepslate",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:sculk",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "decorators": [],
+  "objects": []
+}

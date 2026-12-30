@@ -1,0 +1,261 @@
+{
+  "name": "Village taiga",
+  "derivative": "minecraft:taiga",
+  "vanillaDerivative": "minecraft:taiga",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 70,
+      "max": 70
+    },
+    {
+      "generator": "village_margin",
+      "min": 6,
+      "max": 6
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ],
+  "mergeFloatingChildBiomes": true,
+  "floatingChildBiomes": [
+    {
+      "biome": "isles/taiga",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "PERLIN",
+        "zoom": 1.5967
+      },
+      "footprintThreshold": 0.035,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 6.6
+      },
+      "minHeightAboveSurface": 125,
+      "maxHeightAboveSurface": 128,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 1.74
+      },
+      "topShapeAmp": 0.78,
+      "maxTopHeight": 9,
+      "maxThickness": 63,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 13,
+      "bottomDepthMax": 42,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 9,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 1,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 8
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 7
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 12
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": false,
+      "color": "#557D62",
+      "carveStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.52
+      },
+      "carveThreshold": 0.85,
+      "extraObjects": [
+        {
+          "place": [
+            "trees/spruce_1",
+            "trees/spruce_2"
+          ],
+          "chance": 0.51,
+          "density": 2
+        }
+      ]
+    }
+  ],
+  "color": "#A9C6DE",
+  "biomeSkyScatter": [
+    "minecraft:taiga"
+  ],
+  "biomeScatter": [
+    "minecraft:taiga"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 4
+  },
+  "structures": [
+    {
+      "placementId": "village-taiga",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:village_taiga",
+          "jigsaw": {
+            "maxDistanceVertical": 18,
+            "maxDistanceHorizontal": 52
+          }
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 8,
+      "separation": 6,
+      "salt": 667788,
+      "underground": false,
+      "minHeight": 131,
+      "maxHeight": 133,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      },
+      "stilt": {
+        "maxDepth": 32,
+        "spacing": 1,
+        "palette": {
+          "palette": [
+            {
+              "block": "minecraft:cobblestone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "placementId": "land23-village_taiga-trail_ruins",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:trail_ruins"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 25,
+      "separation": 12,
+      "salt": 227716,
+      "underground": false,
+      "minHeight": 131,
+      "maxHeight": 133,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      }
+    },
+    {
+      "placementId": "land39-village_taiga-camp",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:abandoned_camp_taiga"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 91342,
+      "underground": false,
+      "minHeight": 131,
+      "maxHeight": 133,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      },
+      "stilt": {
+        "maxDepth": 8,
+        "spacing": 1,
+        "palette": {
+          "palette": [
+            {
+              "block": "minecraft:dirt"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

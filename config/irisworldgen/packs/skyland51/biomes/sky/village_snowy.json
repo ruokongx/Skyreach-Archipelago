@@ -1,0 +1,244 @@
+{
+  "name": "Village snowy",
+  "derivative": "minecraft:snowy_plains",
+  "vanillaDerivative": "minecraft:snowy_plains",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 47,
+      "max": 47
+    },
+    {
+      "generator": "village_margin",
+      "min": 6,
+      "max": 6
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ],
+  "mergeFloatingChildBiomes": true,
+  "floatingChildBiomes": [
+    {
+      "biome": "isles/snowy_plains",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "PERLIN",
+        "zoom": 1.5967
+      },
+      "footprintThreshold": 0.035,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 6.6
+      },
+      "minHeightAboveSurface": 105,
+      "maxHeightAboveSurface": 108,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 2.1
+      },
+      "topShapeAmp": 0.6,
+      "maxTopHeight": 8,
+      "maxThickness": 63,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 13,
+      "bottomDepthMax": 42,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 9,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 1,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 8
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 7
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 12
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": false,
+      "color": "#557D62",
+      "carveStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.52
+      },
+      "carveThreshold": 0.85,
+      "extraObjects": [
+        {
+          "place": [
+            "trees/spruce_1",
+            "trees/spruce_2"
+          ],
+          "chance": 0.09,
+          "density": 1
+        }
+      ]
+    }
+  ],
+  "color": "#A9C6DE",
+  "biomeSkyScatter": [
+    "minecraft:snowy_plains"
+  ],
+  "biomeScatter": [
+    "minecraft:snowy_plains"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 4
+  },
+  "structures": [
+    {
+      "placementId": "village-snowy",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:village_snowy",
+          "jigsaw": {
+            "maxDistanceVertical": 18,
+            "maxDistanceHorizontal": 52
+          }
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 8,
+      "separation": 6,
+      "salt": 667788,
+      "underground": false,
+      "minHeight": 108,
+      "maxHeight": 110,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      },
+      "stilt": {
+        "maxDepth": 32,
+        "spacing": 1,
+        "palette": {
+          "palette": [
+            {
+              "block": "minecraft:stone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "placementId": "land23-village_snowy-igloo",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:igloo"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 24,
+      "separation": 12,
+      "salt": 227715,
+      "underground": false,
+      "minHeight": 108,
+      "maxHeight": 110,
+      "allowWater": true,
+      "terrain": {
+        "mode": "FLATTEN",
+        "horizontalPadding": 2,
+        "flattenRange": 6
+      },
+      "stilt": {
+        "maxDepth": 8,
+        "spacing": 1,
+        "palette": {
+          "palette": [
+            {
+              "block": "minecraft:snow_block"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

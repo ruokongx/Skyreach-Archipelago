@@ -1,0 +1,458 @@
+{
+  "name": "dripstone_caves",
+  "derivative": "minecraft:dripstone_caves",
+  "vanillaDerivative": "minecraft:dripstone_caves",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:gravel",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc0",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc1",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc2",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc3",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc4",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc5",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=tip]"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum]"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=tip]"
+        }
+      ],
+      "style": {
+        "expression": "bud6",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=tip]"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum]"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=tip]"
+        }
+      ],
+      "style": {
+        "expression": "bud7",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=tip]"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum]"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=tip]"
+        }
+      ],
+      "style": {
+        "expression": "bud8",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=tip]"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum]"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=tip]"
+        }
+      ],
+      "style": {
+        "expression": "bud9",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=tip]"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum]"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=tip]"
+        }
+      ],
+      "style": {
+        "expression": "bud10",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=tip]"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=frustum]"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=down,thickness=tip]"
+        }
+      ],
+      "style": {
+        "expression": "bud11",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc15",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc16",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc17",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=up,thickness=tip]"
+        }
+      ],
+      "style": {
+        "expression": "rise18",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=up,thickness=tip]"
+        }
+      ],
+      "style": {
+        "expression": "rise19",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:pointed_dripstone[vertical_direction=up,thickness=tip]"
+        }
+      ],
+      "style": {
+        "expression": "rise20",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc21",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dripstone_block"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ]
+    },
+    {
+      "minHeight": 120,
+      "maxHeight": 120,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ]
+    }
+  ],
+  "decorators": [],
+  "objects": [],
+  "lockLayers": false
+}

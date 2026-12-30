@@ -1,0 +1,249 @@
+{
+  "name": "Medium Jungle",
+  "derivative": "minecraft:jungle",
+  "vanillaDerivative": "minecraft:jungle",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 57,
+      "max": 57
+    },
+    {
+      "generator": "temple_margin",
+      "min": 24,
+      "max": 24
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ],
+  "mergeFloatingChildBiomes": true,
+  "floatingChildBiomes": [
+    {
+      "biome": "isles/jungle",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "PERLIN",
+        "zoom": 1.14
+      },
+      "footprintThreshold": 0.29,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 6.6
+      },
+      "minHeightAboveSurface": 132,
+      "maxHeightAboveSurface": 135,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 1.85
+      },
+      "topShapeAmp": 0.75,
+      "maxTopHeight": 10,
+      "maxThickness": 63,
+      "bottomStyle": {
+        "style": "PERLIN",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 14,
+      "bottomDepthMax": 32,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 9,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 1,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 1,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 8
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 7
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 12
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#557D62",
+      "carveStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.52
+      },
+      "carveThreshold": 0.91
+    }
+  ],
+  "color": "#D8B36C",
+  "biomeSkyScatter": [
+    "minecraft:jungle",
+    "minecraft:sparse_jungle"
+  ],
+  "biomeScatter": [
+    "minecraft:jungle",
+    "minecraft:sparse_jungle"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 4
+  },
+  "structures": [
+    {
+      "placementId": "land23-medium_jungle-jungle_pyramid",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:jungle_pyramid"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 14,
+      "separation": 7,
+      "salt": 227713,
+      "underground": false,
+      "minHeight": 137,
+      "maxHeight": 139,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      },
+      "stilt": {
+        "maxDepth": 16,
+        "spacing": 1,
+        "palette": {
+          "palette": [
+            {
+              "block": "minecraft:mossy_cobblestone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "placementId": "land23-medium_jungle-trail_ruins",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:trail_ruins"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 18,
+      "separation": 9,
+      "salt": 227716,
+      "underground": false,
+      "minHeight": 137,
+      "maxHeight": 139,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      }
+    },
+    {
+      "placementId": "land23-medium_jungle-ruined_portal_jungle",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:ruined_portal_jungle"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 10,
+      "salt": 227717,
+      "underground": false,
+      "minHeight": 137,
+      "maxHeight": 139,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      },
+      "stilt": {
+        "maxDepth": 7,
+        "spacing": 1,
+        "palette": {
+          "palette": [
+            {
+              "block": "minecraft:netherrack"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
