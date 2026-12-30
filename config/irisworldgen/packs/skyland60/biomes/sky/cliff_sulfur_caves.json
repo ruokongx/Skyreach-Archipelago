@@ -1,0 +1,167 @@
+{
+  "name": "sulfur_caves cliffs",
+  "derivative": "minecraft:sulfur_caves",
+  "vanillaDerivative": "minecraft:sulfur_caves",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 87,
+      "max": 87
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ],
+  "mergeFloatingChildBiomes": true,
+  "floatingChildBiomes": [
+    {
+      "biome": "caves/gallery_sulfur_caves",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "SIMPLEX",
+        "zoom": 1.375
+      },
+      "footprintThreshold": 0.52912,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 7.24
+      },
+      "minHeightAboveSurface": 12,
+      "maxHeightAboveSurface": 115,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 1.408
+      },
+      "topShapeAmp": 1,
+      "maxTopHeight": 21,
+      "maxThickness": 86,
+      "bottomStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 15,
+      "bottomDepthMax": 65,
+      "bottomExponent": 1.08,
+      "edgeTaperWidth": 15,
+      "edgeTaperExponent": 1.12,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 1.4,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 120,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:stone"
+            },
+            {
+              "block": "minecraft:andesite"
+            },
+            {
+              "block": "minecraft:tuff"
+            },
+            {
+              "block": "minecraft:stone"
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#557D62"
+    },
+    {
+      "biome": "caves/gallery_sulfur_caves",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "SIMPLEX",
+        "zoom": 1.3
+      },
+      "footprintThreshold": 0.52912,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 9.84
+      },
+      "minHeightAboveSurface": 142,
+      "maxHeightAboveSurface": 238,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 1.408
+      },
+      "topShapeAmp": 1,
+      "maxTopHeight": 21,
+      "maxThickness": 86,
+      "bottomStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 15,
+      "bottomDepthMax": 65,
+      "bottomExponent": 1.08,
+      "edgeTaperWidth": 15,
+      "edgeTaperExponent": 1.12,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 1.4,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 120,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:stone"
+            },
+            {
+              "block": "minecraft:andesite"
+            },
+            {
+              "block": "minecraft:tuff"
+            },
+            {
+              "block": "minecraft:stone"
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#557D62"
+    }
+  ],
+  "color": "#7FC08A",
+  "biomeSkyScatter": [
+    "minecraft:sulfur_caves"
+  ],
+  "biomeScatter": [
+    "minecraft:sulfur_caves"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 4
+  }
+}

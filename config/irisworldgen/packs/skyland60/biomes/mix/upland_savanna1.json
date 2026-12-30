@@ -1,0 +1,145 @@
+{
+  "name": "savanna",
+  "derivative": "minecraft:savanna",
+  "vanillaDerivative": "minecraft:savanna",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:gravel",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:dirt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:dirt",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 6,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 12
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 110,
+      "maxHeight": 120,
+      "palette": [
+        {
+          "block": "minecraft:deepslate",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.16,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.36
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:short_dry_grass",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "trees/acacia_1",
+        "trees/acacia_2"
+      ],
+      "chance": 0.26,
+      "density": 2
+    }
+  ],
+  "biomeScatter": [
+    "minecraft:savanna_plateau",
+    "minecraft:savanna"
+  ],
+  "biomeSkyScatter": [
+    "minecraft:savanna_plateau",
+    "minecraft:savanna"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 1.08
+  }
+}

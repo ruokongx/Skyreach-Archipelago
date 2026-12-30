@@ -16,3 +16,6 @@
 *.zip
 *.log
 .env
+!/config/irisworldgen/packs/skyland60/
+!/Land60.md
+!/Land60-传送清单.md

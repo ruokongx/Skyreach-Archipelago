@@ -1,0 +1,259 @@
+{
+  "name": "Small Swamp",
+  "derivative": "minecraft:swamp",
+  "vanillaDerivative": "minecraft:swamp",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 19,
+      "max": 19
+    },
+    {
+      "generator": "village_margin",
+      "min": 6,
+      "max": 6
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ],
+  "mergeFloatingChildBiomes": true,
+  "floatingChildBiomes": [
+    {
+      "biome": "isles/swamp",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "SIMPLEX",
+        "zoom": 1.3096
+      },
+      "footprintThreshold": 0.32,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 6.6
+      },
+      "minHeightAboveSurface": 76,
+      "maxHeightAboveSurface": 79,
+      "minAbsoluteY": -46,
+      "maxAbsoluteY": 305,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 1.45
+      },
+      "topShapeAmp": 0.82,
+      "maxTopHeight": 10,
+      "maxThickness": 63,
+      "bottomStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.78
+      },
+      "bottomDepthMin": 8,
+      "bottomDepthMax": 30,
+      "bottomExponent": 1,
+      "edgeTaperWidth": 8,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 2,
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 1,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 3,
+          "maxHeight": 3,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 8
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 4,
+          "maxHeight": 4,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 7
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 2
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 3,
+          "maxHeight": 5,
+          "palette": [
+            {
+              "block": "minecraft:stone",
+              "weight": 12
+            },
+            {
+              "block": "minecraft:andesite",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:gravel",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "minHeight": 110,
+          "maxHeight": 120,
+          "palette": [
+            {
+              "block": "minecraft:deepslate",
+              "weight": 6
+            },
+            {
+              "block": "minecraft:tuff",
+              "weight": 3
+            },
+            {
+              "block": "minecraft:stone",
+              "weight": 2
+            }
+          ]
+        }
+      ],
+      "objectShrinkFactor": 1,
+      "inheritDecorators": true,
+      "inheritObjects": true,
+      "color": "#557D62",
+      "carveStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.52
+      },
+      "carveThreshold": 0.91,
+      "localFluidHeight": 2
+    }
+  ],
+  "color": "#7FC08A",
+  "biomeSkyScatter": [
+    "minecraft:swamp"
+  ],
+  "biomeScatter": [
+    "minecraft:swamp"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 4
+  },
+  "structures": [
+    {
+      "placementId": "land23-small_swamp-swamp_hut",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:swamp_hut"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 13,
+      "separation": 6,
+      "salt": 227714,
+      "anchor": "SURFACE",
+      "minHeight": 81,
+      "maxHeight": 83,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      },
+      "stilt": {
+        "maxDepth": 12,
+        "spacing": 1,
+        "palette": {
+          "palette": [
+            {
+              "block": "minecraft:oak_log"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "placementId": "land23-small_swamp-ruined_portal_swamp",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:ruined_portal_swamp"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 10,
+      "salt": 227717,
+      "anchor": "SURFACE",
+      "minHeight": 81,
+      "maxHeight": 83,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      },
+      "stilt": {
+        "maxDepth": 7,
+        "spacing": 1,
+        "palette": {
+          "palette": [
+            {
+              "block": "minecraft:netherrack"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "placementId": "land39-small_swamp-camp",
+      "nativeStructures": [
+        {
+          "structure": "minecraft:abandoned_camp_swamp"
+        }
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 16,
+      "separation": 8,
+      "salt": 91339,
+      "anchor": "SURFACE",
+      "minHeight": 81,
+      "maxHeight": 83,
+      "allowWater": true,
+      "terrain": {
+        "mode": "PRESERVE"
+      },
+      "stilt": {
+        "maxDepth": 8,
+        "spacing": 1,
+        "palette": {
+          "palette": [
+            {
+              "block": "minecraft:dirt"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

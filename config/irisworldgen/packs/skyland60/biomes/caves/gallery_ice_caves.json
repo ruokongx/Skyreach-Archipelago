@@ -1,0 +1,437 @@
+{
+  "name": "ice_caves",
+  "derivative": "minecraft:ice_caves",
+  "vanillaDerivative": "minecraft:ice_caves",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:gravel",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:snow_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc0",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:snow_block"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc1",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc2",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:blue_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc3",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc4",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc5",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:ice_crystal[facing=down]"
+        },
+        {
+          "block": "minecraft:brittle_ice"
+        }
+      ],
+      "style": {
+        "expression": "hang6",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:ice_crystal[facing=down]"
+        },
+        {
+          "block": "minecraft:brittle_ice"
+        }
+      ],
+      "style": {
+        "expression": "hang7",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:ice_crystal[facing=down]"
+        },
+        {
+          "block": "minecraft:brittle_ice"
+        }
+      ],
+      "style": {
+        "expression": "hang8",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:ice_crystal[facing=down]"
+        },
+        {
+          "block": "minecraft:brittle_ice"
+        }
+      ],
+      "style": {
+        "expression": "hang9",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:ice_crystal[facing=down]"
+        },
+        {
+          "block": "minecraft:brittle_ice"
+        }
+      ],
+      "style": {
+        "expression": "hang10",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:blue_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc11",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc15",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:blue_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc16",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc17",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:ice_crystal[facing=up]"
+        }
+      ],
+      "style": {
+        "expression": "rise18",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:ice_crystal[facing=up]"
+        }
+      ],
+      "style": {
+        "expression": "rise19",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        },
+        {
+          "block": "minecraft:ice_crystal[facing=up]"
+        }
+      ],
+      "style": {
+        "expression": "rise20",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:cave_air"
+        }
+      ],
+      "style": {
+        "expression": "arc21",
+        "zoom": 1
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ]
+    },
+    {
+      "minHeight": 120,
+      "maxHeight": 120,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ]
+    }
+  ],
+  "decorators": [],
+  "objects": [],
+  "entitySpawners": [
+    "glow_squid"
+  ],
+  "lockLayers": false
+}

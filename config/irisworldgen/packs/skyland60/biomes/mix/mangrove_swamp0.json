@@ -1,0 +1,146 @@
+{
+  "name": "mangrove_swamp",
+  "derivative": "minecraft:mangrove_swamp",
+  "vanillaDerivative": "minecraft:mangrove_swamp",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:gravel",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:mud",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:clay",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:mud",
+          "weight": 7
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.38
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:dirt",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 6,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 12
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 110,
+      "maxHeight": 120,
+      "palette": [
+        {
+          "block": "minecraft:deepslate",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "decorators": [],
+  "objects": [
+    {
+      "place": [
+        "waters/fen0",
+        "waters/fen1",
+        "waters/fen2",
+        "waters/fen3",
+        "waters/fen4",
+        "waters/fen5",
+        "waters/fen6",
+        "waters/fen7",
+        "waters/fen8",
+        "waters/fen9",
+        "waters/fen10",
+        "waters/fen11"
+      ],
+      "chance": 0.46,
+      "density": 1
+    }
+  ],
+  "biomeScatter": [
+    "minecraft:mangrove_swamp",
+    "minecraft:swamp"
+  ],
+  "biomeSkyScatter": [
+    "minecraft:mangrove_swamp",
+    "minecraft:swamp"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 1.08
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "name": "wooded_badlands",
+  "derivative": "minecraft:wooded_badlands",
+  "vanillaDerivative": "minecraft:wooded_badlands",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:gravel",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:coarse_dirt",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 6
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.38
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:orange_terracotta",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:terracotta",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:yellow_terracotta",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:terracotta",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:white_terracotta",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:terracotta",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:terracotta"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:light_gray_terracotta"
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:orange_terracotta"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:red_terracotta"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:terracotta"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:brown_terracotta"
+        }
+      ]
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:terracotta"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:dirt",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 6,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 12
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 110,
+      "maxHeight": 120,
+      "palette": [
+        {
+          "block": "minecraft:deepslate",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.065,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.36
+      },
+      "palette": [
+        {
+          "block": "minecraft:dead_bush",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "chance": 0.075,
+      "palette": [
+        {
+          "block": "minecraft:short_dry_grass"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "trees/oak_1",
+        "trees/oak_2"
+      ],
+      "chance": 0.2,
+      "density": 2
+    }
+  ],
+  "biomeScatter": [
+    "minecraft:wooded_badlands",
+    "minecraft:badlands"
+  ],
+  "biomeSkyScatter": [
+    "minecraft:wooded_badlands",
+    "minecraft:badlands"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 1.08
+  }
+}

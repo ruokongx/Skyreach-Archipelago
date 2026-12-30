@@ -1,0 +1,505 @@
+{
+  "name": "lukewarm_ocean",
+  "derivative": "minecraft:lukewarm_ocean",
+  "vanillaDerivative": "minecraft:lukewarm_ocean",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:gravel",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake0",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake1",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake-bed1",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:seagrass"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake2",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake2",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake-bed2",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:kelp"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake3",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake3",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake3",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake-bed3",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:seagrass"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake4",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake4",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake4",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake4",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake-bed4",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:kelp"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake5",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake5",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake5",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake5",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake5",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake5",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "lake-bed5",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:seagrass"
+        }
+      ]
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "style": {
+        "expression": "basin",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:smooth_sandstone"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:sandstone",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:dirt",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 6,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 12
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 110,
+      "maxHeight": 120,
+      "palette": [
+        {
+          "block": "minecraft:deepslate",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "decorators": [],
+  "objects": [],
+  "entitySpawners": [
+    "cod"
+  ]
+}

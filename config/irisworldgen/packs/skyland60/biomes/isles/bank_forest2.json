@@ -1,0 +1,335 @@
+{
+  "name": "Riverbank forest 2",
+  "derivative": "minecraft:forest",
+  "vanillaDerivative": "minecraft:forest",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:gravel",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "style": {
+        "expression": "flow1-shore",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "style": {
+        "expression": "flow1",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "style": {
+        "expression": "flow1-weed",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:seagrass"
+        }
+      ]
+    },
+    {
+      "style": {
+        "expression": "flow1",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:sand"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:dirt",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 6,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 12
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 110,
+      "maxHeight": 120,
+      "palette": [
+        {
+          "block": "minecraft:deepslate",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.22,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.36
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:fern",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:poppy",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "whitelist": [
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "chance": 0.065,
+      "stackMin": 1,
+      "stackMax": 2,
+      "palette": [
+        {
+          "block": "minecraft:sugar_cane"
+        }
+      ]
+    },
+    {
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "chance": 0.008,
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:bush",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:dandelion",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:poppy",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "trees/oak_1",
+        "trees/oak_2"
+      ],
+      "chance": 0.65,
+      "density": 2
+    }
+  ],
+  "biomeScatter": [
+    "minecraft:forest",
+    "minecraft:river"
+  ],
+  "biomeSkyScatter": [
+    "minecraft:forest",
+    "minecraft:river"
+  ],
+  "biomeStyle": {
+    "expression": "flow1",
+    "zoom": 1
+  },
+  "entitySpawners": [
+    "salmon",
+    "squid"
+  ]
+}
