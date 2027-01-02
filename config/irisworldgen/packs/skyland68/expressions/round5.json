@@ -1,0 +1,10 @@
+{
+  "functions": [
+    {
+      "name": "h",
+      "engineStreamValue": "NATURAL_HEIGHT",
+      "args": 2
+    }
+  ],
+  "expression": "1/(1+0.015*(abs(h(x,y)-h(x+5,y))+abs(h(x,y)-h(x-5,y))+abs(h(x,y)-h(x,y+5))+abs(h(x,y)-h(x,y-5))))"
+}

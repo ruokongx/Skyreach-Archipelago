@@ -1,0 +1,437 @@
+{
+  "name": "Skyreach Land 68",
+  "version": 1,
+  "mode": {
+    "type": "OVERWORLD"
+  },
+  "regions": [
+    "verdant",
+    "sunward",
+    "frost",
+    "expanse"
+  ],
+  "environment": "NORMAL",
+  "dimensionHeight": {
+    "min": -64,
+    "max": 320
+  },
+  "logicalHeight": 384,
+  "fluidHeight": 56,
+  "bedrock": false,
+  "carvingEnabled": false,
+  "landChance": 1,
+  "regionZoom": 8,
+  "regionStyle": {
+    "style": "SIMPLEX"
+  },
+  "biomeZoom": 3.2,
+  "coordFractureDistance": 0,
+  "rockPalette": {
+    "palette": [
+      {
+        "block": "minecraft:air"
+      }
+    ]
+  },
+  "fluidPalette": {
+    "palette": [
+      {
+        "block": "minecraft:air"
+      }
+    ]
+  },
+  "deposits": [
+    {
+      "palette": [
+        {
+          "block": "minecraft:coal_ore"
+        }
+      ],
+      "minHeight": 75,
+      "maxHeight": 355,
+      "heightDistribution": "UNIFORM",
+      "placementScope": "FULL_HEIGHT",
+      "surfaceClearance": 0,
+      "shape": "VANILLA_ELLIPSOID",
+      "minSize": 8,
+      "maxSize": 16,
+      "minPerChunk": 69,
+      "maxPerChunk": 106,
+      "spawnChance": 0.95,
+      "discardChanceOnAirExposure": 0,
+      "replaceableBlocks": [
+        "minecraft:stone",
+        "minecraft:andesite"
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:copper_ore"
+        }
+      ],
+      "minHeight": 75,
+      "maxHeight": 355,
+      "heightDistribution": "UNIFORM",
+      "placementScope": "FULL_HEIGHT",
+      "surfaceClearance": 0,
+      "shape": "VANILLA_ELLIPSOID",
+      "minSize": 5,
+      "maxSize": 10,
+      "minPerChunk": 61,
+      "maxPerChunk": 100,
+      "spawnChance": 0.95,
+      "discardChanceOnAirExposure": 0,
+      "replaceableBlocks": [
+        "minecraft:stone",
+        "minecraft:andesite"
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:iron_ore"
+        }
+      ],
+      "minHeight": 75,
+      "maxHeight": 355,
+      "heightDistribution": "UNIFORM",
+      "placementScope": "FULL_HEIGHT",
+      "surfaceClearance": 0,
+      "shape": "VANILLA_ELLIPSOID",
+      "minSize": 5,
+      "maxSize": 10,
+      "minPerChunk": 76,
+      "maxPerChunk": 115,
+      "spawnChance": 0.95,
+      "discardChanceOnAirExposure": 0,
+      "replaceableBlocks": [
+        "minecraft:stone",
+        "minecraft:andesite",
+        "minecraft:tuff",
+        "minecraft:deepslate",
+        "minecraft:diorite",
+        "minecraft:granite",
+        "minecraft:calcite"
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:deepslate_gold_ore"
+        }
+      ],
+      "minHeight": 75,
+      "maxHeight": 355,
+      "heightDistribution": "UNIFORM",
+      "placementScope": "FULL_HEIGHT",
+      "surfaceClearance": 0,
+      "shape": "VANILLA_ELLIPSOID",
+      "minSize": 4,
+      "maxSize": 8,
+      "minPerChunk": 23,
+      "maxPerChunk": 44,
+      "spawnChance": 0.9,
+      "discardChanceOnAirExposure": 0,
+      "replaceableBlocks": [
+        "minecraft:stone",
+        "minecraft:andesite",
+        "minecraft:deepslate",
+        "minecraft:tuff"
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:deepslate_redstone_ore"
+        }
+      ],
+      "minHeight": 75,
+      "maxHeight": 355,
+      "heightDistribution": "UNIFORM",
+      "placementScope": "FULL_HEIGHT",
+      "surfaceClearance": 0,
+      "shape": "VANILLA_ELLIPSOID",
+      "minSize": 5,
+      "maxSize": 9,
+      "minPerChunk": 23,
+      "maxPerChunk": 44,
+      "spawnChance": 0.9,
+      "discardChanceOnAirExposure": 0,
+      "replaceableBlocks": [
+        "minecraft:stone",
+        "minecraft:andesite",
+        "minecraft:deepslate",
+        "minecraft:tuff"
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:deepslate_lapis_ore"
+        }
+      ],
+      "minHeight": 75,
+      "maxHeight": 355,
+      "heightDistribution": "UNIFORM",
+      "placementScope": "FULL_HEIGHT",
+      "surfaceClearance": 0,
+      "shape": "VANILLA_ELLIPSOID",
+      "minSize": 4,
+      "maxSize": 8,
+      "minPerChunk": 19,
+      "maxPerChunk": 28,
+      "spawnChance": 0.85,
+      "discardChanceOnAirExposure": 0,
+      "replaceableBlocks": [
+        "minecraft:stone",
+        "minecraft:andesite",
+        "minecraft:deepslate",
+        "minecraft:tuff"
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:deepslate_diamond_ore"
+        }
+      ],
+      "minHeight": 75,
+      "maxHeight": 355,
+      "heightDistribution": "UNIFORM",
+      "placementScope": "FULL_HEIGHT",
+      "surfaceClearance": 0,
+      "shape": "VANILLA_ELLIPSOID",
+      "minSize": 4,
+      "maxSize": 10,
+      "minPerChunk": 14,
+      "maxPerChunk": 26,
+      "spawnChance": 0.58,
+      "discardChanceOnAirExposure": 0,
+      "replaceableBlocks": [
+        "minecraft:stone",
+        "minecraft:andesite",
+        "minecraft:deepslate",
+        "minecraft:tuff"
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:emerald_ore"
+        }
+      ],
+      "minHeight": 75,
+      "maxHeight": 355,
+      "heightDistribution": "UNIFORM",
+      "placementScope": "FULL_HEIGHT",
+      "surfaceClearance": 0,
+      "shape": "VANILLA_ELLIPSOID",
+      "minSize": 1,
+      "maxSize": 3,
+      "minPerChunk": 10,
+      "maxPerChunk": 20,
+      "spawnChance": 0.6,
+      "discardChanceOnAirExposure": 0,
+      "replaceableBlocks": [
+        "minecraft:stone",
+        "minecraft:andesite",
+        "minecraft:deepslate",
+        "minecraft:tuff"
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:deepslate_coal_ore"
+        }
+      ],
+      "minHeight": 75,
+      "maxHeight": 355,
+      "heightDistribution": "UNIFORM",
+      "placementScope": "FULL_HEIGHT",
+      "surfaceClearance": 0,
+      "shape": "VANILLA_ELLIPSOID",
+      "minSize": 4,
+      "maxSize": 8,
+      "minPerChunk": 9,
+      "maxPerChunk": 14,
+      "spawnChance": 0.7,
+      "discardChanceOnAirExposure": 0,
+      "replaceableBlocks": [
+        "minecraft:deepslate"
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:deepslate_copper_ore"
+        }
+      ],
+      "minHeight": 75,
+      "maxHeight": 355,
+      "heightDistribution": "UNIFORM",
+      "placementScope": "FULL_HEIGHT",
+      "surfaceClearance": 0,
+      "shape": "VANILLA_ELLIPSOID",
+      "minSize": 4,
+      "maxSize": 8,
+      "minPerChunk": 9,
+      "maxPerChunk": 20,
+      "spawnChance": 0.7,
+      "discardChanceOnAirExposure": 0,
+      "replaceableBlocks": [
+        "minecraft:deepslate"
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:granite"
+        }
+      ],
+      "minHeight": 75,
+      "maxHeight": 355,
+      "heightDistribution": "UNIFORM",
+      "placementScope": "FULL_HEIGHT",
+      "surfaceClearance": 0,
+      "shape": "VANILLA_ELLIPSOID",
+      "minSize": 22,
+      "maxSize": 39,
+      "minPerChunk": 4,
+      "maxPerChunk": 7,
+      "spawnChance": 0.8,
+      "discardChanceOnAirExposure": 0,
+      "replaceableBlocks": [
+        "minecraft:stone",
+        "minecraft:andesite"
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:diorite"
+        }
+      ],
+      "minHeight": 75,
+      "maxHeight": 355,
+      "heightDistribution": "UNIFORM",
+      "placementScope": "FULL_HEIGHT",
+      "surfaceClearance": 0,
+      "shape": "VANILLA_ELLIPSOID",
+      "minSize": 22,
+      "maxSize": 39,
+      "minPerChunk": 4,
+      "maxPerChunk": 7,
+      "spawnChance": 0.8,
+      "discardChanceOnAirExposure": 0,
+      "replaceableBlocks": [
+        "minecraft:stone",
+        "minecraft:andesite"
+      ]
+    }
+  ],
+  "importedStructures": {
+    "disabledExact": [
+      "minecraft:ancient_city",
+      "minecraft:bastion_remnant",
+      "minecraft:desert_pyramid",
+      "minecraft:end_city",
+      "minecraft:fortress",
+      "minecraft:jungle_pyramid",
+      "minecraft:mansion",
+      "minecraft:mineshaft",
+      "minecraft:mineshaft_mesa",
+      "minecraft:monument",
+      "minecraft:nether_fossil",
+      "minecraft:ruined_portal",
+      "minecraft:ruined_portal_desert",
+      "minecraft:ruined_portal_jungle",
+      "minecraft:ruined_portal_mountain",
+      "minecraft:ruined_portal_nether",
+      "minecraft:ruined_portal_ocean",
+      "minecraft:ruined_portal_swamp",
+      "minecraft:stronghold",
+      "minecraft:trail_ruins",
+      "minecraft:trial_chambers"
+    ],
+    "frequencyOverrides": [
+      {
+        "structureSet": "minecraft:shipwrecks",
+        "multiplier": 0.01
+      },
+      {
+        "structureSet": "minecraft:buried_treasures",
+        "multiplier": 0.01
+      },
+      {
+        "structureSet": "minecraft:ocean_ruins",
+        "multiplier": 0.01
+      },
+      {
+        "structureSet": "minecraft:villages",
+        "multiplier": 0.01
+      },
+      {
+        "structureSet": "minecraft:pillager_outposts",
+        "multiplier": 0.01
+      },
+      {
+        "structureSet": "minecraft:abandoned_camp",
+        "multiplier": 0.01
+      }
+    ]
+  },
+  "importedFeatures": {
+    "enabled": true,
+    "steps": [
+      "LAKES",
+      "FLUID_SPRINGS",
+      "LOCAL_MODIFICATIONS",
+      "UNDERGROUND_STRUCTURES",
+      "SURFACE_STRUCTURES",
+      "UNDERGROUND_ORES",
+      "UNDERGROUND_DECORATION",
+      "VEGETAL_DECORATION",
+      "TOP_LAYER_MODIFICATION"
+    ],
+    "disabledExact": [
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_coal_lower",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_iron_small",
+      "minecraft:ore_gold",
+      "minecraft:ore_gold_lower",
+      "minecraft:ore_redstone",
+      "minecraft:ore_redstone_lower",
+      "minecraft:ore_diamond",
+      "minecraft:ore_diamond_medium",
+      "minecraft:ore_diamond_large",
+      "minecraft:ore_diamond_buried",
+      "minecraft:ore_lapis",
+      "minecraft:ore_lapis_buried",
+      "minecraft:ore_copper",
+      "minecraft:ore_gold_extra",
+      "minecraft:ore_emerald",
+      "minecraft:ore_copper_large",
+      "minecraft:ice_cave_ore_coal_upper",
+      "minecraft:ice_cave_ore_coal_lower",
+      "minecraft:ice_cave_ore_iron_upper",
+      "minecraft:ice_cave_ore_iron_middle",
+      "minecraft:ice_cave_ore_iron_small",
+      "minecraft:ice_cave_ore_gold",
+      "minecraft:ice_cave_ore_gold_lower",
+      "minecraft:ice_cave_ore_redstone",
+      "minecraft:ice_cave_ore_redstone_lower",
+      "minecraft:ice_cave_ore_diamond",
+      "minecraft:ice_cave_ore_diamond_medium",
+      "minecraft:ice_cave_ore_diamond_large",
+      "minecraft:ice_cave_ore_diamond_buried",
+      "minecraft:ice_cave_ore_lapis",
+      "minecraft:ice_cave_ore_lapis_buried",
+      "minecraft:ice_cave_ore_copper"
+    ]
+  },
+  "preventLeafDecay": false
+}

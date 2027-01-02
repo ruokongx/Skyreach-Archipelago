@@ -1,0 +1,287 @@
+{
+  "name": "swamp",
+  "derivative": "minecraft:swamp",
+  "vanillaDerivative": "minecraft:swamp",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:gravel",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "style": {
+        "expression": "marshleaf",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:air"
+        },
+        {
+          "block": "minecraft:lily_pad"
+        }
+      ]
+    },
+    {
+      "style": {
+        "expression": "marsh",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "style": {
+        "expression": "marsh",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:water"
+        },
+        {
+          "block": "minecraft:water"
+        }
+      ]
+    },
+    {
+      "style": {
+        "expression": "marsh",
+        "zoom": 1
+      },
+      "zoom": 1,
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:clay"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:dirt",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 6,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 12
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 110,
+      "maxHeight": 120,
+      "palette": [
+        {
+          "block": "minecraft:deepslate",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.08360000000000001,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.36
+      },
+      "palette": [
+        {
+          "block": "minecraft:blue_orchid",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:short_grass",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:brown_mushroom",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "trees/oak_1",
+        "trees/oak_2"
+      ],
+      "chance": 0.32,
+      "density": 2
+    }
+  ],
+  "biomeScatter": [
+    "minecraft:mangrove_swamp",
+    "minecraft:swamp"
+  ],
+  "biomeSkyScatter": [
+    "minecraft:mangrove_swamp",
+    "minecraft:swamp"
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX",
+    "zoom": 1.08
+  }
+}

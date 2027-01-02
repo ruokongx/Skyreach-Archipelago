@@ -1,0 +1,20 @@
+{
+  "group": "NORMAL",
+  "initialSpawns": [
+    {
+      "entity": "salmon",
+      "minSpawns": 2,
+      "maxSpawns": 4,
+      "rarity": 1
+    }
+  ],
+  "spawns": [
+    {
+      "entity": "salmon",
+      "minSpawns": 1,
+      "maxSpawns": 2,
+      "rarity": 1
+    }
+  ],
+  "maxEntitiesPerChunk": 3
+}

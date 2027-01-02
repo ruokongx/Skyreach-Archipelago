@@ -2,7 +2,7 @@
 
 **天穹群岛是为 Minecraft Java 版制作的 [Iris World Gen](https://github.com/VolmitSoftware/Iris) 世界生成配包。** 它把主世界大陆拆成悬在虚空中的群岛。每个种子都会生成不同的世界，你可以在一座小岛上安家，沿着岩壁找矿，再搭桥去其他岛寻找村庄和新的生存资源。
 
-[Land60 · Iris 5 预发行版](https://github.com/ruokongx/Skyreach-Archipelago/releases/tag/land60) · [Land51 · Iris 4 稳定版](https://github.com/ruokongx/Skyreach-Archipelago/releases/tag/land51) · [Iris 生成器仓库](https://github.com/VolmitSoftware/Iris) · [配包源码](config/irisworldgen/packs)
+[Land68 · Iris 5 预发行版](https://github.com/ruokongx/Skyreach-Archipelago/releases/tag/land68) · [Land60](https://github.com/ruokongx/Skyreach-Archipelago/releases/tag/land60) · [Land51 · Iris 4 稳定版](https://github.com/ruokongx/Skyreach-Archipelago/releases/tag/land51) · [Iris 生成器仓库](https://github.com/VolmitSoftware/Iris) · [配包源码](config/irisworldgen/packs)
 
 ## 群岛实景
 
@@ -31,7 +31,7 @@
 - **岛上的海洋**　海洋缩成带沙滩或石岸的湖盆。暖水湖能找到珊瑚，冷水湖有海带，部分深水湖为海底神殿留出空间。河流沿岛面穿过草坡和沙砾岸。
 - **村庄与冒险**　村庄沿岛面高低拼接，保留原版道路、房屋和村民。废弃矿井、试炼密室、远古城市和要塞也有各自的生成规则。部分道路和地基可能伸出岛缘。
 
-查找生存资源可参考 [Land51 构建清单](构建清单.md)。新版的地形、结构和验证范围见 [Land60 更新说明](Land60.md)及[分类传送清单](Land60-传送清单.md)。
+查找生存资源可参考 [Land51 构建清单](构建清单.md)。[Land68 更新说明](Land68.md)包含异常刷怪修复、安装方法与复查坐标。Land60 的地形、结构和验证范围见 [Land60 更新说明](Land60.md)及[分类传送清单](Land60-传送清单.md)。
 
 ## 安装前准备
 
@@ -41,10 +41,11 @@
 
 | 配包 | 测试使用的 Iris World Gen | 适用场景 |
 |---|---|---|
+| [Land68 预发行版](https://github.com/ruokongx/Skyreach-Archipelago/releases/download/land68/Skyreach-Land68.zip) | Iris 5.0.0 本地 Fabric 26.4 适配构建 | 修复普通岛下异常刷怪，保留细雪和村庄小湖 |
 | [Land60 预发行版](https://github.com/ruokongx/Skyreach-Archipelago/releases/download/land60/Skyreach-Land60.zip) | [5.0.0 源码](https://github.com/VolmitSoftware/Iris/tree/5.0.0-26.1.2-26.4.1)的本地 Fabric 26.4 适配构建 | 新建测试世界，体验分层群系与地下结构适配 |
 | [Land51 稳定版](https://github.com/ruokongx/Skyreach-Archipelago/releases/tag/land51) | [4.3.9 源码](https://github.com/VolmitSoftware/Iris/tree/4.3.9-26.1.2-26.4)的 Fabric 26.4 构建 | 继续使用 Iris 4 的玩家 |
 
-**请先取得兼容的引擎。** 两个 ZIP 均不含引擎。Land60 使用的本地构建补充了 26.4 目标和 Fabric API 模块依赖，其他构建及插件端兼容性待验证。Land51 的测试构建关闭了可选的 MythicMobs 和 MythicCrucible 集成。请分开使用两个实例，勿用 Iris 5 打开 Iris 4 的旧世界。
+**请先取得兼容的引擎。** 各版 ZIP 均不含引擎。Land60 和 Land68 使用的本地构建补充了 26.4 目标和 Fabric API 模块依赖，其他构建及插件端兼容性待验证。Land51 的测试构建关闭了可选的 MythicMobs 和 MythicCrucible 集成。请分开使用两个实例，勿用 Iris 5 打开 Iris 4 的旧世界。
 
 ## 单人游戏
 
@@ -58,6 +59,19 @@
 停服并备份世界，在服务端根目录按上面的方法放置引擎和配包。编辑 `server.properties`，让 `level-name` 指向一个尚未使用的世界目录。启动后检查控制台是否成功加载配包。
 
 <details open>
+<summary>Land68 的文件路径、世界类型和服务端参数</summary>
+
+单人世界类型选 **Skyreach Land 68**。确认实例根目录下存在 `config/irisworldgen/packs/skyland68/dimensions/skyland68.json`。服务端新世界可使用以下参数。
+
+```properties
+level-name=skyreach-land68
+generate-structures=true
+level-type=irisworldgen\:packs/736b796c616e643638/dimensions/736b796c616e643638/preset
+```
+
+</details>
+
+<details>
 <summary>Land60 的文件路径、世界类型和服务端参数</summary>
 
 单人世界类型选 **Skyreach Land 60**。确认实例根目录下存在 `config/irisworldgen/packs/skyland60/dimensions/skyland60.json`。服务端新世界可使用以下参数。
